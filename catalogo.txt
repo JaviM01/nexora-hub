@@ -1,0 +1,173 @@
+firma 7eb45153add4b751cc7b74501ed1b05ab0426c3ec1c0d23c27433eeac2efbd3bc0e27f3803dbb37116cf2688652f4f3bad94f07ba78b67587aceab58e3beb098
+{
+ "formato": 1,
+ "serie": 3,
+ "apps": [
+  {
+   "id": "launcher",
+   "nombre": "Nexora Launcher",
+   "color": "F63C62",
+   "lema": {
+    "es": "Todos tus juegos en una sola ventana",
+    "en": "All your games in a single window"
+   },
+   "resumen": {
+    "es": "Reúne los juegos de todas tus tiendas y los que añadas tú. Al abrir uno, la ventana se cierra y no te quita recursos mientras juegas.",
+    "en": "Brings together the games from all your stores, plus any you add. When you open one, the window closes, so it takes nothing away while you play."
+   },
+   "puntos": [
+    {
+     "es": "Encuentra sin ayuda lo que tengas en Steam, Epic, Riot, Xbox, EA, Ubisoft, Battle.net y GOG.",
+     "en": "Finds what you have on Steam, Epic, Riot, Xbox, EA, Ubisoft, Battle.net and GOG by itself."
+    },
+    {
+     "es": "Pone un banner a cada juego y deja tus favoritos arriba.",
+     "en": "Gives each game a banner and keeps your favorites at the top."
+    },
+    {
+     "es": "Se abre con el atajo de teclado que elijas.",
+     "en": "Opens with the keyboard shortcut you choose."
+    }
+   ],
+   "al_instalar": {},
+   "al_actualizar": {},
+   "repo": "JaviM01/nexora-launcher",
+   "instalador": "nexora-setup.exe",
+   "argumentos": "--instalar",
+   "firma": "nexora",
+   "clave": "e602f0589f6dcef5bc785cfeaced29e7acc410f5ad73f37caa98cec791279aca5c413f2e91731922004a549e84dfa9f8601be1b1c00631824603bfa433ccbdfd",
+   "programa": "nexora.exe",
+   "registro": "Nexora Launcher",
+   "mismo": true,
+   "icono": {
+    "archivo": "launcher.png",
+    "sha256": "ec1839dadc8d974d1ad7afc6012d114c78a0e6725adffcc6620c33a398c13c49"
+   },
+   "captura": {
+    "es": {
+     "archivo": "launcher-es.png",
+     "sha256": "ce4dc7af1a4fa27873cd995447a087254efb0aa2b0b8b71314fc5405e75c07d8"
+    },
+    "en": {
+     "archivo": "launcher-en.png",
+     "sha256": "079872a273ea25815a5356c0477f248f5003ef8d6e8b2d3032e79638f863ac62"
+    }
+   }
+  },
+  {
+   "id": "deck",
+   "nombre": "Nexora Deck",
+   "color": "C8FF4D",
+   "lema": {
+    "es": "Un panel de teclas para tu PC",
+    "en": "A key deck for your PC"
+   },
+   "resumen": {
+    "es": "Pulsa un atajo, toca una tecla y se abre tu aplicación, tu web o tu terminal. También sirve de mesa de sonidos para Discord y para tus partidas.",
+    "en": "Press a shortcut, hit a key, and your app, website or terminal opens. It's also a soundboard for Discord and your games."
+   },
+   "puntos": [
+    {
+     "es": "Silencia el micro, cambia la salida de audio y ajusta el volumen de cada programa.",
+     "en": "Mute your mic, switch the audio output and set the volume of each app."
+    },
+    {
+     "es": "90 sonidos incluidos, y los tuyos, para que se oigan por el micro.",
+     "en": "90 built-in sounds, plus your own, played through your mic."
+    },
+    {
+     "es": "Úsalo también desde el móvil, sin instalar nada en él.",
+     "en": "Use it from your phone too, with nothing to install on it."
+    },
+    {
+     "es": "Enciende y apaga las luces de Home Assistant.",
+     "en": "Turn your Home Assistant lights on and off."
+    }
+   ],
+   "al_instalar": {},
+   "al_actualizar": {
+    "es": "Si estás en una llamada con tus sonidos por el micro, espera a terminarla: tu voz se corta un momento al actualizar.",
+    "en": "If you're on a call with sounds going through your mic, wait until it ends: your voice cuts out for a moment while updating."
+   },
+   "repo": "JaviM01/nexora-deck",
+   "instalador": "nexora-deck-setup.exe",
+   "argumentos": "--instalar",
+   "firma": "nexora-deck",
+   "clave": "e602f0589f6dcef5bc785cfeaced29e7acc410f5ad73f37caa98cec791279aca5c413f2e91731922004a549e84dfa9f8601be1b1c00631824603bfa433ccbdfd",
+   "programa": "nexora-deck.exe",
+   "registro": "Nexora Deck",
+   "mismo": true,
+   "icono": {
+    "archivo": "deck.png",
+    "sha256": "42be4b9cae71bf41a02eabbd0b2636fcc94cae4da393e3fd65d02c4794cd5fb1"
+   },
+   "captura": {
+    "es": {
+     "archivo": "deck-es.png",
+     "sha256": "23bfbc5206efebff9baba988e4910ed3007e990e70ea1489578a7114896c0f2c"
+    },
+    "en": {
+     "archivo": "deck-en.png",
+     "sha256": "0a9ac5c6a3c86e00d2f9113f51d5c7ec03413121299808a327f0502df4a55cfc"
+    }
+   }
+  },
+  {
+   "id": "buscador",
+   "nombre": "Buscador",
+   "color": "FFB020",
+   "lema": {
+    "es": "Encuentra cualquier cosa de tu PC al instante",
+    "en": "Find anything on your PC instantly"
+   },
+   "resumen": {
+    "es": "Pulsa Alt+J, escribe y aparecen tus aplicaciones, juegos, carpetas y archivos. Lo que buscas no sale de tu PC.",
+    "en": "Press Alt+J, start typing, and your apps, games, folders and files appear. What you search for never leaves your PC."
+   },
+   "puntos": [
+    {
+     "es": "Busca en todos tus discos, también en memorias USB.",
+     "en": "Searches all your drives, USB sticks included."
+    },
+    {
+     "es": "Aprende: lo que más abres sube en la lista.",
+     "en": "It learns: what you open most moves up the list."
+    },
+    {
+     "es": "No se abre encima de un juego a pantalla completa.",
+     "en": "It won't open on top of a full-screen game."
+    }
+   ],
+   "al_instalar": {
+    "es": "Windows te pedirá permiso, porque necesita un servicio que lea la lista de archivos del disco.",
+    "en": "Windows will ask for permission, because it needs a service that reads the drive's list of files."
+   },
+   "al_actualizar": {
+    "es": "Windows te pedirá permiso para actualizarlo.",
+    "en": "Windows will ask for permission to update it."
+   },
+   "repo": "JaviM01/buscador",
+   "instalador": "buscador-setup.exe",
+   "argumentos": "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART",
+   "firma": "buscador",
+   "clave": "258df5e83fba6da0c18efcaf9d8fdab5c25a40da5fcf948e648689faba92b4b308675e401d47f4a3e1f5b727ae2913cebc832f2b3fcfd7deab971098ff14aeda",
+   "programa": "buscador.exe",
+   "registro": "{6B0C5B0E-6B1B-4D0B-9C55-0B6C2D0F7A31}_is1",
+   "mismo": false,
+   "icono": {
+    "archivo": "buscador.png",
+    "sha256": "7c76a7b5405d3617aba49908aebb911c62140bb11dd18c1d31ae17ba005e49f1"
+   },
+   "captura": {
+    "es": {
+     "archivo": "buscador-es.png",
+     "sha256": "a0b7ef8e5d40c52fc8b59ca6634e1f91730f9095fc5212082d5e7700a5822d90"
+    },
+    "en": {
+     "archivo": "buscador-en.png",
+     "sha256": "c76043f1321fe985d3daf428874fb168a8366e0cbdf91d2c00fb2dc06d6399ea"
+    }
+   }
+  }
+ ]
+}
