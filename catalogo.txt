@@ -1,7 +1,7 @@
-firma bced4707ee219f5e6a18ea12251d2e20aa39226aa84b3a8c094a6b8e4bf373bf0aa9d5c46d901dabdd2e64b373a084a476e1c1d9109f9ff4b0e80211b2772bc8
+firma 2192055e5e089fff0fa5a0e885143b5e98f3000949128f7c0d0e4e84cc8be9ee6f09e4bdcb96d7f5055d6f859b3b0ac1a8da34e91f2acfb7403cbc41d88e2e26
 {
  "formato": 1,
- "serie": 5,
+ "serie": 6,
  "apps": [
   {
    "id": "launcher",
@@ -157,7 +157,7 @@ firma bced4707ee219f5e6a18ea12251d2e20aa39226aa84b3a8c094a6b8e4bf373bf0aa9d5c46d
    "mismo": false,
    "icono": {
     "archivo": "search.png",
-    "sha256": "7c76a7b5405d3617aba49908aebb911c62140bb11dd18c1d31ae17ba005e49f1"
+    "sha256": "5678b50683e7cc60e8e3fa24a9318a732818242b0bb826b8a7029ee9f6561db1"
    },
    "captura": {
     "es": {
