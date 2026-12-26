@@ -1,7 +1,7 @@
-firma 7eb45153add4b751cc7b74501ed1b05ab0426c3ec1c0d23c27433eeac2efbd3bc0e27f3803dbb37116cf2688652f4f3bad94f07ba78b67587aceab58e3beb098
+firma a81876a7187b81e16ed52fb06a06e069d0d35f3a1f2c095dfb48cbe007576d47b02d1038bce24ba48da324d4cad54527c5661793fc107db49848722285794005
 {
  "formato": 1,
- "serie": 3,
+ "serie": 4,
  "apps": [
   {
    "id": "launcher",
@@ -166,6 +166,57 @@ firma 7eb45153add4b751cc7b74501ed1b05ab0426c3ec1c0d23c27433eeac2efbd3bc0e27f3803
     "en": {
      "archivo": "buscador-en.png",
      "sha256": "c76043f1321fe985d3daf428874fb168a8366e0cbdf91d2c00fb2dc06d6399ea"
+    }
+   }
+  },
+  {
+   "id": "zero",
+   "nombre": "Nexora Zero",
+   "color": "62D4FF",
+   "lema": {
+    "es": "Desinstala programas y lo que dejan",
+    "en": "Uninstall apps and what they leave behind"
+   },
+   "resumen": {
+    "es": "Mira qué ocupa cada programa, quita varios a la vez y borra después sus restos. Te lo enseña todo antes y guarda una copia por si te hace falta.",
+    "en": "See how much space each app takes, remove several at once and then clear their leftovers. It shows you everything first and keeps a backup in case you need it."
+   },
+   "puntos": [
+    {
+     "es": "Explica cada resto: qué es, dónde está y si puede ser importante.",
+     "en": "Explains each leftover: what it is, where it is and whether it may be important."
+    },
+    {
+     "es": "Lo que puede llevar documentos, partidas o contraseñas sale sin marcar.",
+     "en": "Anything that may hold documents, saved games or passwords is left unticked."
+    },
+    {
+     "es": "Los restos que borras se guardan 30 días y se recuperan con un clic.",
+     "en": "Leftovers you delete are kept for 30 days and restored with one click."
+    }
+   ],
+   "al_instalar": {},
+   "al_actualizar": {},
+   "repo": "JaviM01/nexora-zero",
+   "instalador": "nexora-zero-setup.exe",
+   "argumentos": "--instalar",
+   "firma": "nexora-zero",
+   "clave": "e602f0589f6dcef5bc785cfeaced29e7acc410f5ad73f37caa98cec791279aca5c413f2e91731922004a549e84dfa9f8601be1b1c00631824603bfa433ccbdfd",
+   "programa": "nexora-zero.exe",
+   "registro": "Nexora Zero",
+   "mismo": true,
+   "icono": {
+    "archivo": "zero.png",
+    "sha256": "1fa58d5e3c92ee676c239f202979d39184bf0ae89b4efd71639ec17128582665"
+   },
+   "captura": {
+    "es": {
+     "archivo": "zero-es.png",
+     "sha256": "0d470c9e3ebdb56cd251fb9955f795fb41dfa13bdc075a7cec568a3354bbb53d"
+    },
+    "en": {
+     "archivo": "zero-en.png",
+     "sha256": "f4499fa1020ab783e34b232eb7167e4c54f9a1bc8fb5bb6ede07c859fef58148"
     }
    }
   }
