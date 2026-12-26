@@ -1,7 +1,7 @@
-firma a81876a7187b81e16ed52fb06a06e069d0d35f3a1f2c095dfb48cbe007576d47b02d1038bce24ba48da324d4cad54527c5661793fc107db49848722285794005
+firma bced4707ee219f5e6a18ea12251d2e20aa39226aa84b3a8c094a6b8e4bf373bf0aa9d5c46d901dabdd2e64b373a084a476e1c1d9109f9ff4b0e80211b2772bc8
 {
  "formato": 1,
- "serie": 4,
+ "serie": 5,
  "apps": [
   {
    "id": "launcher",
@@ -113,8 +113,8 @@ firma a81876a7187b81e16ed52fb06a06e069d0d35f3a1f2c095dfb48cbe007576d47b02d1038bc
    }
   },
   {
-   "id": "buscador",
-   "nombre": "Buscador",
+   "id": "search",
+   "nombre": "Nexora Search",
    "color": "FFB020",
    "lema": {
     "es": "Encuentra cualquier cosa de tu PC al instante",
@@ -139,32 +139,33 @@ firma a81876a7187b81e16ed52fb06a06e069d0d35f3a1f2c095dfb48cbe007576d47b02d1038bc
     }
    ],
    "al_instalar": {
-    "es": "Windows te pedirá permiso, porque necesita un servicio que lea la lista de archivos del disco.",
-    "en": "Windows will ask for permission, because it needs a service that reads the drive's list of files."
+    "es": "Windows te pedirá permiso, porque necesita un servicio que lea la lista de archivos del disco. Si tenías Buscador, este es su nuevo nombre: conservas tu atajo y tu historial.",
+    "en": "Windows will ask for permission, because it needs a service that reads the drive's list of files. If you had Buscador, this is its new name: you keep your shortcut and history."
    },
    "al_actualizar": {
-    "es": "Windows te pedirá permiso para actualizarlo.",
-    "en": "Windows will ask for permission to update it."
+    "es": "Windows te pedirá permiso para actualizarlo. Si tenías Buscador, este es su nuevo nombre: conservas tu atajo y tu historial.",
+    "en": "Windows will ask for permission to update it. If you had Buscador, this is its new name: you keep your shortcut and history."
    },
-   "repo": "JaviM01/buscador",
-   "instalador": "buscador-setup.exe",
+   "repo": "JaviM01/nexora-search",
+   "instalador": "nexora-search-setup.exe",
    "argumentos": "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART",
    "firma": "buscador",
    "clave": "258df5e83fba6da0c18efcaf9d8fdab5c25a40da5fcf948e648689faba92b4b308675e401d47f4a3e1f5b727ae2913cebc832f2b3fcfd7deab971098ff14aeda",
-   "programa": "buscador.exe",
+   "programa": "nexora-search.exe",
+   "programa_antes": "buscador.exe",
    "registro": "{6B0C5B0E-6B1B-4D0B-9C55-0B6C2D0F7A31}_is1",
    "mismo": false,
    "icono": {
-    "archivo": "buscador.png",
+    "archivo": "search.png",
     "sha256": "7c76a7b5405d3617aba49908aebb911c62140bb11dd18c1d31ae17ba005e49f1"
    },
    "captura": {
     "es": {
-     "archivo": "buscador-es.png",
+     "archivo": "search-es.png",
      "sha256": "a0b7ef8e5d40c52fc8b59ca6634e1f91730f9095fc5212082d5e7700a5822d90"
     },
     "en": {
-     "archivo": "buscador-en.png",
+     "archivo": "search-en.png",
      "sha256": "c76043f1321fe985d3daf428874fb168a8366e0cbdf91d2c00fb2dc06d6399ea"
     }
    }
