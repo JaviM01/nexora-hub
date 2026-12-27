@@ -1,7 +1,7 @@
-firma d615bd390d4b7929f5173eaa6be42c7ba4b9eec32c6e7df04e9a027b78f7c4d9a2af9edbc1812b91ed37c4819ab795f06a32417870bf565b8ce48eb3090b343b
+firma a36cf8569a438efe4009640958ec0ac8dc8085dcc6f4bd4741dc755f05b09dd8a458709829b117e79b26cc90ff85cd68b489d4392062a3e1255af6cd581b25d0
 {
  "formato": 1,
- "serie": 7,
+ "serie": 8,
  "apps": [
   {
    "id": "launcher",
@@ -275,6 +275,60 @@ firma d615bd390d4b7929f5173eaa6be42c7ba4b9eec32c6e7df04e9a027b78f7c4d9a2af9edbc1
     "en": {
      "archivo": "drop-en.png",
      "sha256": "d6be5a3ac66c150c7357b81eb914d6eff73072948ec4a4e32de7b287b6babfc1"
+    }
+   }
+  },
+  {
+   "id": "setup",
+   "nombre": "Nexora Setup",
+   "color": "D6F24B",
+   "lema": {
+    "es": "Tus programas y drivers, de una vez",
+    "en": "Your apps and drivers, all at once"
+   },
+   "resumen": {
+    "es": "Para cuando formatees: elige tus programas, deja que encuentre tus drivers e instálalo todo desde una ventana, sin ir web por web.",
+    "en": "For after a clean install: pick your apps, let it find your drivers and install everything from one window, instead of going website by website."
+   },
+   "puntos": [
+    {
+     "es": "Steam, Discord, Brave, Spotify, WinRAR y otros programas habituales, listos para marcar.",
+     "en": "Steam, Discord, Brave, Spotify, WinRAR and other popular apps, ready to tick."
+    },
+    {
+     "es": "Encuentra los drivers que faltan o tienen versión nueva: gráfica, chipset, red y Bluetooth.",
+     "en": "Finds missing or outdated drivers: graphics, chipset, network and Bluetooth."
+    },
+    {
+     "es": "Solo usa drivers de NVIDIA, AMD y el catálogo de Microsoft, y comprueba cada uno.",
+     "en": "Only uses drivers from NVIDIA, AMD and Microsoft's catalog, and checks each one."
+    }
+   ],
+   "al_instalar": {},
+   "al_actualizar": {
+    "es": "Si está instalando algo, espera a que termine.",
+    "en": "If it's installing something, wait until it finishes."
+   },
+   "repo": "JaviM01/nexora-setup",
+   "instalador": "nexora-setup-setup.exe",
+   "argumentos": "--instalar",
+   "firma": "nexora-setup",
+   "clave": "e602f0589f6dcef5bc785cfeaced29e7acc410f5ad73f37caa98cec791279aca5c413f2e91731922004a549e84dfa9f8601be1b1c00631824603bfa433ccbdfd",
+   "programa": "nexora-setup.exe",
+   "registro": "Nexora Setup",
+   "mismo": true,
+   "icono": {
+    "archivo": "setup.png",
+    "sha256": "112748b0d05ad44fc614fd9feb8c75d3ac2aa800b5ddac3ca65e16c4196b71c7"
+   },
+   "captura": {
+    "es": {
+     "archivo": "setup-es.png",
+     "sha256": "9a402e63929b9d08caa7dfc3c0ec8685508830159aa11b8a787e21845ded6029"
+    },
+    "en": {
+     "archivo": "setup-en.png",
+     "sha256": "242c33e05d9bfe8bbc7aab121a314f2c99d064d34b52aa720b2df5d83642597f"
     }
    }
   }
