@@ -1,7 +1,7 @@
-firma 2192055e5e089fff0fa5a0e885143b5e98f3000949128f7c0d0e4e84cc8be9ee6f09e4bdcb96d7f5055d6f859b3b0ac1a8da34e91f2acfb7403cbc41d88e2e26
+firma d615bd390d4b7929f5173eaa6be42c7ba4b9eec32c6e7df04e9a027b78f7c4d9a2af9edbc1812b91ed37c4819ab795f06a32417870bf565b8ce48eb3090b343b
 {
  "formato": 1,
- "serie": 6,
+ "serie": 7,
  "apps": [
   {
    "id": "launcher",
@@ -218,6 +218,63 @@ firma 2192055e5e089fff0fa5a0e885143b5e98f3000949128f7c0d0e4e84cc8be9ee6f09e4bdcb
     "en": {
      "archivo": "zero-en.png",
      "sha256": "f4499fa1020ab783e34b232eb7167e4c54f9a1bc8fb5bb6ede07c859fef58148"
+    }
+   }
+  },
+  {
+   "id": "drop",
+   "nombre": "Nexora Drop",
+   "color": "FF7A59",
+   "lema": {
+    "es": "Pasa archivos entre tu iPhone y tu PC",
+    "en": "Send files between your iPhone and PC"
+   },
+   "resumen": {
+    "es": "Envía fotos, vídeos y archivos en los dos sentidos por la red de tu casa. Sin nube, sin cuentas y sin instalar nada en el móvil.",
+    "en": "Send photos, videos and files both ways over your home network. No cloud, no account and nothing to install on your phone."
+   },
+   "puntos": [
+    {
+     "es": "Envía desde el menú Compartir del iPhone, con un atajo que creas una sola vez.",
+     "en": "Send from the iPhone share menu, with a shortcut you set up once."
+    },
+    {
+     "es": "Arrastra archivos a la ventana y descárgalos en el móvil.",
+     "en": "Drag files into the window and download them on your phone."
+    },
+    {
+     "es": "Solo entran los móviles que conectes con el código QR.",
+     "en": "Only phones you connect with the QR code can get in."
+    }
+   ],
+   "al_instalar": {
+    "es": "La primera vez que lo abras, Windows puede preguntar por el firewall: permite el acceso en redes privadas para que el móvil encuentre el PC.",
+    "en": "The first time you open it, Windows may ask about the firewall: allow access on private networks so your phone can find your PC."
+   },
+   "al_actualizar": {
+    "es": "Si estás pasando archivos, espera a que terminen: al actualizar se cortan.",
+    "en": "If you're sending files, wait until they finish: updating interrupts them."
+   },
+   "repo": "JaviM01/nexora-drop",
+   "instalador": "nexora-drop-setup.exe",
+   "argumentos": "--instalar",
+   "firma": "nexora-drop",
+   "clave": "e602f0589f6dcef5bc785cfeaced29e7acc410f5ad73f37caa98cec791279aca5c413f2e91731922004a549e84dfa9f8601be1b1c00631824603bfa433ccbdfd",
+   "programa": "nexora-drop.exe",
+   "registro": "Nexora Drop",
+   "mismo": true,
+   "icono": {
+    "archivo": "drop.png",
+    "sha256": "c6e6dce163bf6d1a1da3cf8039e989415851d2a35bccbb241051730eb2c5391e"
+   },
+   "captura": {
+    "es": {
+     "archivo": "drop-es.png",
+     "sha256": "f1d631b437bf2cc2f1c2816afa7d12fb8129ea1dc768d518abf6289d4f97cda9"
+    },
+    "en": {
+     "archivo": "drop-en.png",
+     "sha256": "d6be5a3ac66c150c7357b81eb914d6eff73072948ec4a4e32de7b287b6babfc1"
     }
    }
   }
