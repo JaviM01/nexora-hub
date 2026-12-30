@@ -1,7 +1,7 @@
-firma a36cf8569a438efe4009640958ec0ac8dc8085dcc6f4bd4741dc755f05b09dd8a458709829b117e79b26cc90ff85cd68b489d4392062a3e1255af6cd581b25d0
+firma 064d6a2fd07cd102a2d5e2e7f88a4e9036ed1f8ffb37972646cea0c822e4e57e82a3cd9ba251145476e330c88f70ea773e7a8ee578132b481d6f9137f66dbf75
 {
  "formato": 1,
- "serie": 8,
+ "serie": 9,
  "apps": [
   {
    "id": "launcher",
@@ -329,6 +329,63 @@ firma a36cf8569a438efe4009640958ec0ac8dc8085dcc6f4bd4741dc755f05b09dd8a458709829
     "en": {
      "archivo": "setup-en.png",
      "sha256": "242c33e05d9bfe8bbc7aab121a314f2c99d064d34b52aa720b2df5d83642597f"
+    }
+   }
+  },
+  {
+   "id": "link",
+   "nombre": "Nexora Link",
+   "color": "6E9BFF",
+   "lema": {
+    "es": "Comparte una carpeta entera con Muse",
+    "en": "Share a whole folder with Muse"
+   },
+   "resumen": {
+    "es": "Elige una carpeta, pega un mensaje en Muse y su ordenador se la descarga entera. Sin subir los archivos uno a uno y sin cuentas.",
+    "en": "Choose a folder, paste a message into Muse and its computer downloads everything. No uploading files one by one, and no account."
+   },
+   "puntos": [
+    {
+     "es": "Si guardas más archivos, dile «baja los nuevos» y se salta los que ya tiene.",
+     "en": "Save more files, tell it \"get the new ones\" and it skips what it already has."
+    },
+    {
+     "es": "Si se corta, sigue donde estaba.",
+     "en": "If it's interrupted, it picks up where it left off."
+    },
+    {
+     "es": "El enlace es de solo lectura y se cierra al cabo de una hora, o cuando quieras.",
+     "en": "The link is read-only and closes after an hour, or whenever you want."
+    }
+   ],
+   "al_instalar": {
+    "es": "El enlace pasa por Pinggy, un servicio externo, y lleva la IP de tu conexión. Pégalo solo en Muse y no lo uses para archivos confidenciales.",
+    "en": "The link goes through Pinggy, an outside service, and includes your connection's IP. Paste it only into Muse and don't use it for confidential files."
+   },
+   "al_actualizar": {
+    "es": "Si Muse está descargando, espera a que termine: al actualizar se cierra el enlace.",
+    "en": "If Muse is downloading, wait until it finishes: updating closes the link."
+   },
+   "repo": "JaviM01/nexora-link",
+   "instalador": "nexora-link-setup.exe",
+   "argumentos": "--instalar",
+   "firma": "nexora-link",
+   "clave": "e602f0589f6dcef5bc785cfeaced29e7acc410f5ad73f37caa98cec791279aca5c413f2e91731922004a549e84dfa9f8601be1b1c00631824603bfa433ccbdfd",
+   "programa": "nexora-link.exe",
+   "registro": "Nexora Link",
+   "mismo": true,
+   "icono": {
+    "archivo": "link.png",
+    "sha256": "b37449091e4cfbc5140d43a314c70efff1eb6417bd55c1730234f04b36a0f318"
+   },
+   "captura": {
+    "es": {
+     "archivo": "link-es.png",
+     "sha256": "782f29633608446fd46c1d7b0c8a73763638b577a27db1866a91926b7479d8c0"
+    },
+    "en": {
+     "archivo": "link-en.png",
+     "sha256": "2dcaaaabdf4b243be47a65192ec91fce18ca42638ad32f7e94c51177fd389ba2"
     }
    }
   }
