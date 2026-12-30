@@ -1,7 +1,7 @@
-firma 4f23f9a6eb3fc0d454d3a576b4c3254cc33020c51b21e634742eac6d718d258a60d5ed1b360af638b468c157e9550132ddc192216608db8dcee7b82c537bf8f9
+firma 373fac4355be729606f4a3d14c0268382011750dc8fc41f1a74cbda5f8bdf9b201ddb2f2785780b73e02ebfb04dee94de675c6790281fac0b35fc205a93eb506
 {
  "formato": 1,
- "serie": 11,
+ "serie": 12,
  "apps": [
   {
    "id": "launcher",
@@ -345,6 +345,10 @@ firma 4f23f9a6eb3fc0d454d3a576b4c3254cc33020c51b21e634742eac6d718d258a60d5ed1b36
     "en": "Choose a folder, paste a message into Muse and its computer downloads everything. No uploading files one by one, and no account."
    },
    "puntos": [
+    {
+     "es": "Tú eliges qué archivos se comparten y cuáles no.",
+     "en": "You choose which files are shared and which aren't."
+    },
     {
      "es": "Si guardas más archivos, dile «baja los nuevos» y se salta los que ya tiene.",
      "en": "Save more files, tell it \"get the new ones\" and it skips what it already has."
