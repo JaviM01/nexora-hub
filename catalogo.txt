@@ -1,7 +1,7 @@
-firma 064d6a2fd07cd102a2d5e2e7f88a4e9036ed1f8ffb37972646cea0c822e4e57e82a3cd9ba251145476e330c88f70ea773e7a8ee578132b481d6f9137f66dbf75
+firma 86a601358c42a1ec1b7b56aa9c0a84e670341f9f001eca658e42fbdc31cf7443209e9d488a0b2fb38f1ebf32771796282c9d8aaebbc748b8eea1bc9b78f35690
 {
  "formato": 1,
- "serie": 9,
+ "serie": 10,
  "apps": [
   {
    "id": "launcher",
@@ -386,6 +386,63 @@ firma 064d6a2fd07cd102a2d5e2e7f88a4e9036ed1f8ffb37972646cea0c822e4e57e82a3cd9ba2
     "en": {
      "archivo": "link-en.png",
      "sha256": "2dcaaaabdf4b243be47a65192ec91fce18ca42638ad32f7e94c51177fd389ba2"
+    }
+   }
+  },
+  {
+   "id": "cast",
+   "nombre": "Nexora Cast",
+   "color": "9B7BFF",
+   "lema": {
+    "es": "La pantalla de tu iPhone en el PC",
+    "en": "Your iPhone screen on your PC"
+   },
+   "resumen": {
+    "es": "Mira y escucha tu iPhone en el PC, en directo y sin cables. Usa la función Duplicar pantalla del propio iPhone: en el móvil no hay que instalar nada.",
+    "en": "See and hear your iPhone on your PC, live and without cables. It uses the iPhone's own Screen Mirroring: there's nothing to install on the phone."
+   },
+   "puntos": [
+    {
+     "es": "Pensada para tener poco retraso: si una imagen llega tarde, se salta en vez de acumularse.",
+     "en": "Made for low delay: late frames are skipped instead of piling up."
+    },
+    {
+     "es": "Con sonido, pantalla completa y siempre visible, y la ventana gira con el móvil.",
+     "en": "With sound, full screen and always on top, and the window turns with your phone."
+    },
+    {
+     "es": "Va por tu propia red, sin nube ni cuentas. El iPhone y el PC tienen que estar en la misma.",
+     "en": "It goes over your own network, with no cloud or account. The iPhone and the PC must be on the same one."
+    }
+   ],
+   "al_instalar": {
+    "es": "La primera vez, Windows puede preguntar por el firewall: permite el acceso o el iPhone no la encontrará.",
+    "en": "The first time, Windows may ask about the firewall: allow access, or the iPhone won't find it."
+   },
+   "al_actualizar": {
+    "es": "Si estás viendo el iPhone, se cortará.",
+    "en": "If you're mirroring your iPhone, it will stop."
+   },
+   "repo": "JaviM01/nexora-cast",
+   "instalador": "nexora-cast-setup.exe",
+   "argumentos": "--instalar",
+   "firma": "nexora-cast",
+   "clave": "e602f0589f6dcef5bc785cfeaced29e7acc410f5ad73f37caa98cec791279aca5c413f2e91731922004a549e84dfa9f8601be1b1c00631824603bfa433ccbdfd",
+   "programa": "nexora-cast.exe",
+   "registro": "Nexora Cast",
+   "mismo": true,
+   "icono": {
+    "archivo": "cast.png",
+    "sha256": "44dbe1765cdc09614aea6074b1a06aaa6ecb57815ed738ff9724f9d0b769c112"
+   },
+   "captura": {
+    "es": {
+     "archivo": "cast-es.png",
+     "sha256": "6592e5c52cbd34c6ea333204ab8d15eb4c6a0c7417373d45085aef542dce66fb"
+    },
+    "en": {
+     "archivo": "cast-en.png",
+     "sha256": "836367c5ff590f290c8f8563b71e4e551319bb68d4da679ff5107708bcf9fc64"
     }
    }
   }
